@@ -2,3 +2,4 @@
 1.1 adding dependencies
 
 2. download the data by using kagglehub and explore it using data wrangler extention
+2.1 Find if there is any relationship between missing data (prefferred way is missingness heat map using seaborn)

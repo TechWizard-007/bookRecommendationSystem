@@ -18,6 +18,7 @@ dependencies = [
     "pandas>=3.1.2",
     "python-dotenv>=1.2.4",
     "seaborn>=0.13.2",
+    "sweetviz>=2.3.3",
     "transformers>=5.27.0",
 ]
 

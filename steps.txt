@@ -1,2 +1,4 @@
 1. Text Data set from kaggle for cleaning it later on.
 1.1 adding dependencies
+
+2. download the data by using kagglehub and explore it using data wrangler extention
